@@ -1,0 +1,14 @@
+target/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+.m2/
+.metadata/
+.settings/
+.project
+.classpath
+.factorypath
+.sts4-cache/
+.mvn-local-settings.xml
+*.log
